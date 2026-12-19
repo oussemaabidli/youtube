@@ -1,0 +1,16 @@
+{
+  "name": "faceless-shorts-creator",
+  "version": "1.0.0",
+  "description": "Create faceless YouTube Shorts with Remotion animation, generative video, or layered collage, plus narration, word-synced captions, sound design, FFmpeg editing, and YouTube Shorts framing.",
+  "author": {
+    "name": "Hasan Aboul Hasan",
+    "url": "https://learnwithhasan.com/"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Faceless Shorts Creator",
+    "shortDescription": "Create narrated, captioned YouTube Shorts.",
+    "longDescription": "A five-skill production workflow for code-animated, generative-video, and paper-collage YouTube Shorts. It guides scripting, Remotion composition, frame review, ElevenLabs voice, word-timed captions, SFX and music, FFmpeg muxing, and Shorts-safe framing.",
+    "developerName": "Hasan Aboul Hasan"
+  }
+}

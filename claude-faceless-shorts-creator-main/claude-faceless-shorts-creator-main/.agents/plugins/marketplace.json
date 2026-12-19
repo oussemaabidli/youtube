@@ -1,0 +1,20 @@
+{
+  "name": "faceless-shorts-local",
+  "interface": {
+    "displayName": "Faceless Shorts Creator (Local)"
+  },
+  "plugins": [
+    {
+      "name": "faceless-shorts-creator",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
